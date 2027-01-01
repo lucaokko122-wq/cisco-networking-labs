@@ -23,7 +23,7 @@ interface FastEthernet0/8
 exit
 ```
 
-![Switch0 trunk status and VLAN lists](evidence/trunks.png)
+![Switch0 trunk status and VLAN lists](trunks.png)
 
 **Reading this capture.** On `Fa0/8` the allowed list includes VLANs 2, 3 and 20, while the final forwarding list shows only VLAN 20 at capture time. I would recheck `show interfaces trunk` and the spanning tree state of VLANs 2 and 3 before drawing a conclusion about forwarding. The client tests are recorded separately.
 
@@ -49,7 +49,7 @@ interface GigabitEthernet0/0.20
 exit
 ```
 
-![Router interfaces and gateway addresses](evidence/interfaces.png)
+![Router interfaces and gateway addresses](interfaces.png)
 
 I enabled HTTP on Server-PT and ran the [baseline checks](VALIDATION.md) before applying the filter.
 
@@ -70,11 +70,11 @@ interface GigabitEthernet0/0.3
 exit
 ```
 
-![CLI showing the corrected ACL command and both inbound interface assignments](evidence/acl-setup.png)
+![CLI showing the corrected ACL command and both inbound interface assignments](acl-setup.png)
 
 The first command in the screenshot contains a typo. I corrected it to `extended` and entered both rules. The router displayed `www` for TCP port 80 in the rule listing.
 
-![Output of show access-lists for WEB_ACCESS](evidence/acl-rules.png)
+![Output of show access-lists for WEB_ACCESS](acl-rules.png)
 
 The list applies to traffic entering the router from the two client VLANs. It does not filter traffic switched locally between hosts in the same VLAN.
 

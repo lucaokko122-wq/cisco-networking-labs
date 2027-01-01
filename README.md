@@ -8,7 +8,7 @@ I built a small network for Accounting and IT. Both departments needed access to
 
 Before I applied the ACL, **each client received 4 of 4 ping replies** from the server. Both clients also loaded its web page. I then applied the ACL to the two client subinterfaces. The final traffic tests are still open.
 
-![Packet Tracer topology with two switches, one router, ten clients and a server](evidence/topology.png)
+![Packet Tracer topology with two switches, one router, ten clients and a server](topology.png)
 
 ## Address plan
 

@@ -11,13 +11,13 @@ I sent four echo requests from each client to `192.168.20.10`. I then opened `ht
 | PC1 | 4 of 4 | 0% | Loaded “Hello world” |
 | Laptop0 | 4 of 4 | 0% | Loaded “Hello world” |
 
-![PC1 and Laptop0 each received four replies](evidence/ping.png)
+![PC1 and Laptop0 each received four replies](ping.png)
 
-![Both client browsers loaded the test page](evidence/http.png)
+![Both client browsers loaded the test page](http.png)
 
 ## After applying WEB_ACCESS
 
-I recorded the [commands assigning the ACL](evidence/acl-setup.png) and the [rule listing](evidence/acl-rules.png). The following table is my plan for the next run. The expected outcomes come from the rules.
+I recorded the [commands assigning the ACL](acl-setup.png) and the [rule listing](acl-rules.png). The following table is my plan for the next run. The expected outcomes come from the rules.
 
 | From | Test | Expected outcome | Status |
 | --- | --- | --- | --- |
